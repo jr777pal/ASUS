@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ASUS Gaming Theme Design System - Black & RGB */
+
+@layer base {
+  :root {
+    /* Core Gaming Theme - Deep Black Backgrounds */
+    --background: 0 0% 4%;
+    --foreground: 0 0% 95%;
+
+    --card: 0 0% 8%;
+    --card-foreground: 0 0% 90%;
+
+    --popover: 0 0% 6%;
+    --popover-foreground: 0 0% 95%;
+
+    /* RGB Gaming Primary - Electric Blue */
+    --primary: 195 100% 60%;
+    --primary-foreground: 0 0% 98%;
+
+    /* Gaming Secondary - Dark Gray with slight blue tint */
+    --secondary: 220 10% 15%;
+    --secondary-foreground: 0 0% 85%;
+
+    /* Muted Dark Grays */
+    --muted: 220 8% 12%;
+    --muted-foreground: 0 0% 65%;
+
+    /* RGB Accent - Purple */
+    --accent: 280 100% 65%;
+    --accent-foreground: 0 0% 98%;
+
+    --destructive: 0 85% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 220 15% 20%;
+    --input: 220 15% 18%;
+    --ring: 195 100% 60%;
+
+    --radius: 0.75rem;
+
+    /* Gaming RGB Colors */
+    --rgb-primary: 195 100% 60%;
+    --rgb-secondary: 280 100% 65%;
+    --rgb-tertiary: 160 100% 50%;
+
+    /* Gaming Gradients */
+    --gradient-rgb: linear-gradient(135deg, hsl(195 100% 60%), hsl(280 100% 65%), hsl(160 100% 50%));
+    --gradient-dark: linear-gradient(135deg, hsl(0 0% 4%), hsl(220 10% 8%));
+    --gradient-glow: linear-gradient(135deg, hsl(195 100% 60% / 0.2), hsl(280 100% 65% / 0.2));
+
+    /* Shadows & Glows */
+    --shadow-rgb: 0 25px 50px -12px hsl(195 100% 60% / 0.25);
+    --shadow-rgb-lg: 0 35px 60px -12px hsl(195 100% 60% / 0.4);
+    --glow-blue: 0 0 40px hsl(195 100% 60% / 0.6);
+    --glow-purple: 0 0 40px hsl(280 100% 65% / 0.6);
+    
+    /* Animations */
+    --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: hsl(var(--background));
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: hsl(var(--rgb-primary));
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--rgb-secondary));
+  }
+}
+
